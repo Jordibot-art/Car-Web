@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models</title>
+    <link rel="stylesheet" href="tesla.css">
+    <link rel="icon" href="Images/icon.png">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="sidebar-header">
+        <a class="logo-wrapper">
+          <img src="Images/logo.png" alt="Logo">
+          <h2 class="hidden">SHIFT GEAR</h2>
+        </a>
+        <button class="toggle-btn">
+          <img src="Images/Greater-than.png" alt="expand button" class="togs">
+        </button>
+      </div>
+
+
+      <div class="sidebar-links">
+        <a class="link" href="lambo.html">
+          <img src="Images/lambo-logo.png" alt="">
+          <span class="hidden">Lamborghini</span>
+        </a>
+
+        <a class="link active" href="tesla.html">
+          <img src="Images/tesla-logo.png" alt="">
+          <span class="hidden">Tesla</span>
+        </a>
+
+        <a class="link" href="ferrari.html">
+          <img src="Images/Ferrari-logo.png" alt="">
+          <span class="hidden">Ferrari</span>
+        </a>
+        </li>
+        <a class="link" href="ford.html">
+          <img src="Images/fordlogo.png" alt="">
+          <span class="hidden">Ford</span>
+        </a>
+      
+        <a class="link" href="toyota.html">
+          <img src="Images/toyota.png" alt="">
+          <span class="hidden">Toyota</span>
+        </a>
+
+        <a class="link" href="mclaren.html">
+          <img src="Images/mclaren-logo.png" alt="">
+          <span class="hidden">McLaren</span>
+        </a>
+
+        <a class="link" href="home.html">
+          <img src="Images/home-icon.png" alt="">
+          <span class="hidden">Home</span>
+        </a>
+
+        <a class="link" href="model.html">
+          <img src="Images/model-icon.png" alt="">
+          <span class="hidden">Models</span>
+        </a>
+
+        <a class="link" href="contact.html">
+          <img src="Images/phone-icon.png" alt="">
+          <span class="hidden">Inquiry</span>
+        </a>
+         
+      </div>
+
+
+        
+    </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+              <h2 style="font-size: 55px;">Tesla</h2>
+              <h1>Models</h1>
+              <a href="#learn-more" class="hero-btn">Learn More</a>
+            </div>
+          </section>
+        
+          <div class="temerario">
+     <img src="Images/teslas2.png" alt="" class="photo1" id="learn-more">
+            <p class="text"> <img src="Images/model S.png" alt="" class="logo">
+                <br><br><br>
+                The Tesla Model S marks a significant milestone in the evolution of electric vehicles, pushing the boundaries of performance and innovation. As a flagship sedan, it combines cutting-edge technology with a sleek, aerodynamic design, embodying the future of sustainable driving. Powered by dual electric motors, the Model S delivers unparalleled acceleration and range, showcasing Tesla's commitment to redefining the electric driving experience. With its advanced autopilot capabilities and a minimalist interior featuring a massive touchscreen interface, the Model S not only sets new standards for electric performance but also elevates the driving experience to new heights.</p>
+          </div>
+          <br>
+          <a href="test25.html" class="button-temerario" id="ModelS"> Model S</a>
+
+
+          <div class="revuelto">
+            
+    <img src="Images/teslas3.png" alt="" class="photo2">
+      <p class="text2"> <img src="Images/Cybertruck.png" alt="" class="logo2">
+                <br><br>
+                The Tesla Cybertruck represents a bold leap into the future of automotive design and utility,<br>
+                challenging conventional norms with its striking, angular aesthetic and robust exoskeleton. Crafted<br>
+                from ultra-hard 30X cold-rolled stainless steel, the Cybertruck is engineered for durability and<br>
+                resilience, capable of withstanding the rigors of both urban and off-road environments. Equipped<br>
+                with powerful electric motors, it offers impressive acceleration and an exceptional towing capacity,<br>
+                redefining expectations for electric trucks.<br>
+     <a href="test26.html" class="button-Revuelto">Cybertruck</a>
+
+                </p>
+
+</div>
+
+     <img src="Images/teslas4.png" alt="" class="photo3">
+     <br>
+
+     <div class="urus">     
+      <img src="Images/teslas5.png" alt="" class="photo4">
+      <p class="text3"> <img src="Images/Model Y.png" alt="" class="logo3">
+        <br><br>
+        The Tesla Model Y is a game-changer in the compact SUV segment, seamlessly blending versatility, performance, and cutting-edge technology. With its spacious interior and impressive cargo capacity, the Model Y is designed for both families and adventurers, offering ample room for passengers and gear alike. Powered by dual electric motors, it delivers exhilarating acceleration and exceptional range, showcasing Tesla's commitment to sustainable driving without compromising performance.
+          <br><br>
+          <a href="test27.html" class="button-Urus">Tesla Model Y</a>
+        <a href="test28.html" class="button-Urus">Tesla Model 3</a> 
+        <a href="test29.html" class="button-Urus">Tesla Model X</a> 
+</p>
+       </div>
+   
+      <img src="Images/teslas6.png" alt="" class="photo5">
+      
+    <script>
+      
+
+const toggleSidebar = () => {
+  if (!isTransitioning) {
+    isTransitioning = true;
+    document.body.classList.toggle("active");
+
+    const isActive = document.body.classList.contains("active");
+    localStorage.setItem('sidebarState', isActive ? 'active' : 'inactive');
+
+    setTimeout(() => {
+      isTransitioning = false;
+    }, 300);
+  }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedState = localStorage.getItem('sidebarState');
+  if (savedState === 'active') {
+    document.body.classList.add('active');
+  }
+});
+    
+      
+const sidebarBtn = document.querySelector(".toggle-btn");
+const sidebar = document.querySelector("aside");
+
+sidebarBtn.addEventListener("click", () => {
+  document.body.classList.toggle("active");
+});
+
+document.body.classList.add("active");
+
+
+    </script>
+  </body>
+</html>

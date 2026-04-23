@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShiftGear</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" href="Images/icon.png">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+        <header class="header">
+          <a href="index.html"><img src="images/shift-removebg-preview.png" alt="logo"></a>
+
+        <nav class="navbar">
+            <a href="index.html" style="--i:1;">Home</a>
+            <a href="model.html" style="--i:2;">Models</a>
+            <a href="contact.html" style="--i:3;">Inquiry</a>
+      
+        </nav>
+
+    </header> 
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Drive into the Future</h1>
+            <p>Discover our range of innovative cars</p>
+            <a href="#con" class="cta-btn"><p class="con1">Inquire Now</p></a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+     <br id="con"><br><br><br>
+    <main>
+      <div class="form-content">
+      <h1>Inquiry Form</h1>
+      <p>Please get in touch with us if you want to buy a car! We are happy to help you.</p>
+      </div>
+      <section id="contact" class="section">
+        <div class="contact-form">
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="ab8ee39c-a224-455e-ae1f-a1cc6d4b15fc">
+          
+                <label for="retailer">Preferred Car Brand:</label>
+                <select name="retailer" id="retailer" onchange="updateModels()">
+                    <option value="Select a Brand">Select a Brand</option>
+                    <option value="LAMBO">Lamborghini</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Toy">Toyota</option>
+                    <option value="Tesla">Tesla</option>
+                    <option value="Ford">Ford</option>
+                    <option value="Mercedes">Mercedes</option>
+                    <option value="Rolls-Royce">Rolls-Royce</option>
+                    <option value="Ferrari">Ferrari</option>
+                    <option value="Land Rover">Land Rover</option>
+                    <option value="Mclaren">McLaren</option>
+                </select><br><br>
+    
+                <label for="model">Car Model of Interest:</label>
+                <select name="model" id="model">
+                    <option value="">Select a Model</option>
+                </select><br><br>
+    
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="firstname" required>
+    
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lastname" required>
+    
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+    
+                <label for="tel">Contact Number:</label>
+                <input type="tel" id="contact" name="contact" required>
+    
+                <label for="message">Message or Additional Information:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+    
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="section__container subscribe__container">
+          <div class="subscribe__content">
+            <p class="section__subheader" style="color: #132d8b;">SHIFTGEAR</p>
+            <h2 class="section__header">Subscribe To</h2>
+            <h2 class="section__header">SHIFTGEAR</h2>
+
+            <p class="section__description">
+              Subscribe to our newsletter and receive exclusive content, expert
+              insights, and special offers delivered directly to your inbox.
+            </p>
+            
+          </div>
+          <div class="subscribe__form">
+            <form action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="ab8ee39c-a224-455e-ae1f-a1cc6d4b15fc">
+              <input type="text" placeholder="Your Email" />
+              <input class="Subscribe-btn" type="submit" value="Subscribe">
+            </form>
+          </div>
+        </div>
+        <div class="section__container footer__container">
+          <div class="footer__col">
+            <div class="logo footer__logo">
+              <a href="#"><img src="images/shift-removebg-preview.png" alt="logo" /></a>
+            </div>
+            <p class="section__description">
+              With a rich legacy spanning 1 year on Web Development. We made a website for semi finals defense.
+            </p>
+            <ul class="footer__socials">
+              <li>
+                <a href="https://www.facebook.com/profile.php?id=61567729138408"><i class="ri-facebook-fill"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+              </li>
+              <li>
+                <a href="https://x.com/ShiftGear111120"><i class="ri-twitter-line"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Our Services</h4>
+            <ul class="footer__links">
+              <li><a href="https://www.facebook.com/kitanthony.lebosada">KIT ANTHONY</a></li>
+              <li><a href="https://www.facebook.com/bogok13">JOSHUA</a></li>
+              <li><a href="https://www.facebook.com/cjamaquin14">CHRISTIAN JOHN</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=61559882728031">JOHN ARIEL</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=100087575589146&mibextid=LQQJ4d">LURAMAE</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=100017789855024">DANNIELLE FRANCIS</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Contact Info</h4>
+            <ul class="footer__links">
+              <li>
+                <p>
+                  Experience the magic of a GEARSHIFT ride as we pamper your car
+                  with precision care
+                </p>
+              </li>
+              <li>
+                <p>Phone: <span>+63 31 7852 397</span></p>
+              </li>
+              <li>
+                <p>Email: <span>shiftgearluxurycars@gmail.com</span></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+      <div class="footer__bar">
+        &copy;ShiftGear 2024. All rights reserved.
+      </div>
+</body>
+
+<script>
+  window.addEventListener('scroll', function() {
+      const header = document.querySelector('.header');
+      const scrollPosition = window.scrollY;
+
+      if (scrollPosition > 0) {
+          header.classList.add('scrolled');
+      } else {
+          header.classList.remove('scrolled');
+      }
+  });
+
+  const models = {
+        "Mclaren": ["McLaren 570S", "Mclaren 570S Spider", "Mclaren GTS", "McLaren Artura"],
+        "Toy": ["Toyota C-HR", "Toyota Mirai", "Toyota Land Cruiser", "Toyota GR86"],
+        "Tesla": ["Model S", "Cybertruck", "Tesla Model Y", "Tesla Model 3", "Tesla Model X"],
+        "LAMBO": ["Temerario", "Revuelto", "Urus SE", "Urus Performante", "Urus S"],
+        "BMW": ["BMW 2 Series Gran Coupe", "BMW 3 Series", "BMW X5"],
+        "Ford": ["Ford Everest Titanium+", "Ford Everest", "Ford Mustang", "Ford Explorer", "Ford Territory"],
+        "Mercedes": ["Wigo", "Camry", "Hilux"],
+        "Rolls-Royce": ["Cullinan", "Ghost", "Phantom"],
+        "Ferrari": ["812 Superfast", "Ferrari F8", "Ferrari Roma", "F8 Tributo Spider", ],
+        "Land Rover": ["Lamborghini Revuelto", "Aventador", "Huracan"],
+        "Toyota": ["Blazer EV", "Corvette", "Silverado"],
+    };
+
+    function updateModels() {
+        const retailerSelect = document.getElementById('retailer');
+        const modelSelect = document.getElementById('model');
+        const selectedBrand = retailerSelect.value;
+
+        modelSelect.innerHTML = '<option value="">Select a Model</option>';
+
+        if (selectedBrand && models[selectedBrand]) {
+            models[selectedBrand].forEach(model => {
+                const option = document.createElement('option');
+                option.value = model;
+                option.textContent = model;
+                modelSelect.appendChild(option);
+            });
+        }
+    }
+
+
+</script>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models</title>
+    <link rel="icon" href="Images/icon.png">
+    <link rel="stylesheet" href="ford.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="sidebar-header">
+        <a class="logo-wrapper">
+          <img src="Images/logo.png" alt="Logo">
+          <h2 class="hidden">SHIFT GEAR</h2>
+        </a>
+        <button class="toggle-btn">
+          <img src="Images/Greater-than.png" alt="expand button" class="togs">
+        </button>
+      </div>
+
+
+      <div class="sidebar-links">
+        <a class="link" href="lambo.html">
+          <img src="Images/lambo-logo.png" alt="">
+          <span class="hidden">Lamborghini</span>
+        </a>
+
+        <a class="link" href="tesla.html">
+          <img src="Images/tesla-logo.png" alt="">
+          <span class="hidden">Tesla</span>
+        </a>
+
+        <a class="link" href="ferrari.html">
+          <img src="Images/Ferrari-logo.png" alt="">
+          <span class="hidden">Ferrari</span>
+        </a>
+        </li>
+        <a class="link active" href="ford.html">
+          <img src="Images/fordlogo.png" alt="">
+          <span class="hidden">Ford</span>
+        </a>
+      
+        <a class="link" href="toyota.html">
+          <img src="Images/toyota.png" alt="">
+          <span class="hidden">Toyota</span>
+        </a>
+
+        <a class="link" href="mclaren.html">
+          <img src="Images/mclaren-logo.png" alt="">
+          <span class="hidden">McLaren</span>
+        </a>
+
+        <a class="link" href="home.html">
+          <img src="Images/home-icon.png" alt="">
+          <span class="hidden">Home</span>
+        </a>
+
+        <a class="link" href="model.html">
+          <img src="Images/model-icon.png" alt="">
+          <span class="hidden">Models</span>
+        </a>
+
+        <a class="link" href="contact.html">
+          <img src="Images/phone-icon.png" alt="">
+          <span class="hidden">Inquiry</span>
+        </a>
+         
+      </div>
+
+
+        
+    </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+              <h2 style="font-size: 55px;">Ford</h2>
+              <h1>Models</h1>
+              <a href="#learn-more" class="hero-btn">Learn More</a>
+            </div>
+          </section>
+        
+          <div class="temerario">
+     <img src="Images/ford1.png" alt="" class="photo1" id="learn-more">
+            <p class="text"> <img src="Images/fordranger.png" alt="" class="logo">
+                <br><br><br>
+                The Ford Ranger is a rugged and versatile midsize pickup truck designed to tackle both work and adventure with ease. Built for durability, the Ranger combines a tough exterior with a powerful yet efficient engine, making it ideal for off-road excursions or heavy-duty tasks. Its turbocharged engine delivers impressive towing capacity and torque, providing the muscle needed for demanding jobs while ensuring a smooth ride on highways and rough terrain alike.</p>
+          </div>
+          <a href="test34.html" class="button-temerario">Ford Ranger</a>
+
+
+          <div class="revuelto">
+            
+    <img src="Images/ford2.png" alt="" class="photo2">
+      <p class="text2"> <img src="Images/Ford Territory.png" alt="" class="logo2">
+                <br><br>
+                The Ford Territory is a modern and stylish SUV designed to provide a comfortable and tech-forward<br>
+                driving experience. With its sleek exterior and spacious interior, the Territory offers the versatility and<br>
+                practicality that families and adventurers need, along with a host of advanced features. Powered by<br>
+                an efficient turbocharged engine, it delivers smooth performance and responsive handling, making it<br>
+                well-suited for both city driving and long road trips.<br>
+     <a href="test35.html" class="button-Revuelto">Ford Territory</a>
+
+                </p>
+
+</div>
+
+    <br>
+     <img src="Images/ford3.png" alt="" class="photo3">
+     <br>
+
+     <div class="urus">     
+      <img src="Images/ford4.png" alt="" class="photo4">
+      <p class="text3"> <img src="Images/Ford Everest.png" alt="" class="logo3">
+        <br><br>
+        The Ford Everest is a robust and versatile SUV built to conquer both rugged terrains and urban environments with ease. Designed with a powerful yet efficient engine, the Everest delivers impressive towing capability and off-road performance, making it ideal for adventurous journeys. Its bold exterior and high ground clearance ensure it can handle challenging landscapes, while advanced 4WD technology offers enhanced traction and control.
+          <br><br>
+          <a href="test36.html" class="button-Urus">Everest</a>
+        <a href="test37.html" class="button-Urus">Everest Titanium+</a> 
+</p>
+       </div>
+   
+      <img src="Images/ford5.png" alt="" class="photo5">
+      
+    <script>
+      
+
+const toggleSidebar = () => {
+  if (!isTransitioning) {
+    isTransitioning = true;
+    document.body.classList.toggle("active");
+
+    const isActive = document.body.classList.contains("active");
+    localStorage.setItem('sidebarState', isActive ? 'active' : 'inactive');
+
+    setTimeout(() => {
+      isTransitioning = false;
+    }, 300);
+  }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedState = localStorage.getItem('sidebarState');
+  if (savedState === 'active') {
+    document.body.classList.add('active');
+  }
+});
+    
+      
+const sidebarBtn = document.querySelector(".toggle-btn");
+const sidebar = document.querySelector("aside");
+
+sidebarBtn.addEventListener("click", () => {
+  document.body.classList.toggle("active");
+});
+
+document.body.classList.add("active");
+
+
+    </script>
+  </body>
+</html>

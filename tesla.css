@@ -1,0 +1,391 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  height: 100vh;
+  background-color: #e4e3e8;
+  padding: 0.375rem;
+  font-family: Poppins, sans-serif;
+  position: relative;
+}
+
+button,
+a {
+  all: unset;
+  font: inherit;
+  cursor: pointer;
+}
+
+nav {
+  position: fixed;
+  transition: width 0.3s ease-in-out; /* Shorter, smoother transition */
+  width: 5rem;
+  height: calc(100vh - 0.75rem);
+  background-color: #ffffff;
+  padding: 1rem 0.75rem;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  transition: width 500ms ease;
+  z-index: 1000;
+}
+body.active nav {
+  width: 15rem;
+}
+
+.sidebar-header,
+.sidebar-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.sidebar-header {
+  margin-bottom: 1.5rem;
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1.25rem;
+}
+.logo-wrapper > img {
+  width: 3.25rem;
+  height: 3.25rem;
+  background-color: #f4f4f6;
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+}
+
+.sidebar-links {
+  flex-direction: column;
+  margin-bottom: auto;
+  gap: 0.6rem;
+  padding-top: 1.5rem;
+}
+nav > .sidebar-links {
+  border-top: 1px solid rgb(211, 211, 211);
+}
+
+body.active .sidebar-links,
+body.active .sidebar-header,
+body.active .user-profile {
+  justify-content: start;
+  align-items: stretch;
+}
+
+.link {
+  display: flex;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  gap: 1.5rem;
+}
+.hidden {
+  display: none;
+  font-size: 15px;
+}
+
+body.active .hidden {
+  display: inline;
+}
+
+.link:hover,
+.link.active:hover {
+  background-color: #e4e4e8;
+}
+.link.active {
+    background-color: #f4f4f6;
+    border-left: 4px solid #000;
+    color: #000;
+  }
+  
+
+.link > img {
+  width: 24px;
+  height: 24px;
+}
+
+.sidebar-bottom .sidebar-links {
+  padding-bottom: 1.5rem;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 10px;
+  right: -50px;
+  padding: 0.5rem;
+  background-color: #fff;
+  border-radius: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.25s ease;
+  z-index: 100%;
+}
+
+.togs {
+    max-width: 35px;
+    height: 40px;
+}
+
+body.active .toggle-btn {
+  transform: rotate(180deg);
+}
+
+.hero {
+    background-image: url('Images/teslas1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+  
+  .hero-content {
+    margin-top: 150px;
+    z-index: 2;
+  }
+  
+  .hero h1 {
+    font-size: 6rem;
+    margin-bottom: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 530px;
+}
+  
+  .hero h2 {
+    font-size: 2.5rem;
+    margin-right: 650px;
+  }
+  
+  .hero-btn {
+    margin-left: 350px;
+    position: absolute;
+    padding: 0.75rem 2rem;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #000;
+    border: 1px solid #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background-color: white;
+    float: right;
+  }
+
+  .hero-btn:hover {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+  }
+
+  .photo1 {
+    max-width: 900px; 
+    max-height: 2000px;
+    clip-path: polygon(0% 0, 100% 0, 60% 100%, 0% 100%);
+}
+
+.temerario {
+    margin-top: 70px;
+    display: flex;
+}
+
+.logo {
+    margin-top: 70px;
+    margin-left: 105px;
+    max-width: 250px;
+    max-height: 50px;
+}
+
+.text {
+  text-align: justify;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.button-temerario {
+    margin-left: 1040px;
+    display: inline-block;
+    padding: 12px 30px;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #000;
+    border: 1px solid #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+.button-temerario:hover {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.photo2 {
+    float: right;
+    max-width: 400px; 
+    max-height: 2000px;
+    clip-path: polygon(45% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.photo3 {
+    margin-top: 38px;
+    float: right;
+    max-width: 685px; 
+    max-height: 900px;
+    clip-path: polygon(37% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.revuelto {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 150px;
+    float: right;
+}
+
+.text2{
+    font-size: 16px;
+    text-align: justify;
+}
+
+.logo2 {
+    margin-left: 200px;
+    max-width: 250px;
+    max-height: 150px;
+}
+
+.button-Revuelto {
+  margin-left: 270px;
+  margin-top: 30px;
+  display: inline-block;
+  padding: 10px 20px;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #000;
+  border: 1px solid #000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  width: auto;
+  align-self: flex-start;
+}
+
+
+.button-Revuelto:hover {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.photo4 {
+  margin-right: 100px; 
+  margin-top: 45%;
+  clip-path: polygon(20% 0, 100% 0, 70% 100%, 0% 100%);
+  max-width: 800px;
+  max-height: 555px;
+  margin-bottom: 0;
+}
+
+.photo5 {
+  margin-top: 40px;
+  margin-left: 30px;
+  max-width: 460px;
+  max-height: 400px;
+  clip-path: polygon(0% 0, 100% 0, 70% 100%, 0% 100%);
+}
+
+.urus {
+  display: flex;
+  margin-top: 1000px;
+}
+
+.text3 {
+  text-align: justify;
+  margin-top: 100px;
+  max-width: 600px;
+  white-space: normal;
+}
+
+.button-Revuelto {
+  margin-left: 270px;
+  margin-top: 30px;
+  display: inline-block;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #000;
+  border: 1px solid #000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  width: auto;
+  align-self: flex-start;
+}
+
+.button-Urus {
+  margin-left: 300px;
+  display: inline-block;
+  padding: 10px 30px;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #000;
+  border: 1px solid #000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  margin-top: 5px;
+  align-self: flex-start;
+
+}
+
+.button-Urus:hover {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.logos {
+  margin-left: 150px;
+}
+
+.logo3 {
+  margin-top: 150px;
+  margin-left: 90px;
+}

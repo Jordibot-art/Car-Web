@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models</title>
+    <link rel="stylesheet" href="model.css">
+    <link rel="icon" href="Images/icon.png">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html"><img src="Images/logo.png" alt="logo"></a>
+
+<nav class="navbar">
+    <a href="index.html" style="--i:1;">Home</a>
+    <a href="model.html" style="--i:2;">Models</a>
+    <a href="contact.html" style="--i:3;">Inquiry</a>
+</nav>
+
+</header>
+
+    <br><br>
+    <div class="carousel">
+
+        <div class="list">
+
+          <div class="item" style="background-image: url(Images/pic2.png);">
+            <div class="content">
+                <div class="title" style="color: white;">lamborghini</div>
+                <div class="name">Temerario</div>
+                <div class="des">YOU CAN'T HIDE WHO YOU ARE</div>
+                <div class="btn">
+                  <a href="lambo.html">
+                    <button>See More</button>
+                  </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="item" style="background-image: url(Images/tesla2.png);">
+                
+          <div class="content">
+              <div class="title">Tesla</div>
+              <div class="name">sedan</div>
+              <div class="des">RIDE WITH THE FUTURE</div>
+              <div class="btn">
+                <a href="tesla.html">
+                  <button>See More</button></a>
+              </div>
+          </div>
+
+      </div>
+
+      
+
+            <div class="item" style="background-image: url(Images/pic1.png);">
+
+                <div class="content">
+                  <div class="title">ford</div>
+                    <div class="name">suv </div>
+                    <div class="des">Ride WITHOUT WORRY</div>
+                    <div class="btn">
+                      <a href="ford.html">
+                        <button>See More</button></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="item" style="background-image: url(Images/pic3.png);">
+                
+                <div class="content">
+                    <div class="title">Ferrari</div>
+                    <div class="name">SF90 Stradale</div>
+                    <div class="des">RIDE WITH A SMILE</div>
+                    <div class="btn">
+                      <a href="ferrari.html">
+                        <button>See More</button>
+                      </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="item" style="background-image: url(Images/pic4.png);">
+                
+              <div class="content">
+                  <div class="title">McLaren</div>
+                  <div class="name">720s</div>
+                  <div class="des">RIDE WITH THE WIND</div>
+                  <div class="btn">
+                    <a href="mclaren.html">
+                      <button>See More</button>
+                    </a>
+                  </div>
+              </div>
+
+          </div>
+
+            <div class="item" style="background-image: url(Images/pic5.png);">
+              <div class="content">
+                  <div class="title">Tesla</div>
+                  <div class="name">Diablo</div>
+                  <div class="des">Speed with confidence</div>
+                  <div class="btn">
+                    <a href="tesla.html">
+                    <button>See More</button>
+                  </a>
+                  </div>
+              </div>
+          </div>
+
+           
+        </div>
+
+        <!--next prev button-->
+        <div class="arrows">
+            <button class="prev"><</button>
+            <button class="next">></button>
+        </div>
+
+
+        <div class="timeRunning"></div>
+
+    </div>
+
+    <form action="" method="get" oninput="this.action=this.querySelector('input').value.toLowerCase() + '.html'" class="searchbar">
+      <datalist id="car-options">
+        <option value="lambo">
+        <option value="tesla"> 
+        <option value="ferarri">
+        <option value="ford">   
+        <option value="toyota">  
+        <option value="mclaren">   
+      
+        </datalist>
+      <div class="container-input">
+        <input type="text" placeholder="Search" list="car-options" name="search" class="input">
+        <button type="submit">
+          <svg fill="#000000" width="20px" height="20px" viewBox="0 0 1920 1920" xmlns="http://www.w3.org/2000/svg">
+            <path d="M790.588 1468.235c-373.722 0-677.647-303.924-677.647-677.647 0-373.722 303.925-677.647 677.647-677.647 373.723 0 677.647 303.925 677.647 677.647 0 373.723-303.924 677.647-677.647 677.647Zm596.781-160.715c120.396-138.692 193.807-319.285 193.807-516.932C1581.176 354.748 1226.428 0 790.588 0S0 354.748 0 790.588s354.748 790.588 790.588 790.588c197.647 0 378.24-73.411 516.932-193.807l516.028 516.142 79.963-79.963-516.142-516.028Z" fill-rule="evenodd"></path>
+          </svg>
+        </button>
+      </div>
+    </form>
+
+  <br><br><br><br>    
+    <div class="container1">
+        <div class="left-section">
+            <img src="Images/gtr1.png" alt="">
+        </div>
+        <div class="right-section">
+            <h1 class="overview">Overview</h1>
+            <p>Welcome to our car model showcase, where automotive enthusiasts and potential buyers can explore a diverse range of vehicles designed to meet various needs and preferences. This page features an array of popular and innovative car models, highlighting their key specifications, unique features, and cultural significance. From luxury sedans to rugged SUVs, each model represents the latest advancements in technology and design, catering to different lifestyles and driving experiences. Dive in to discover the perfect vehicle that aligns with your aspirations, whether you seek performance, comfort, or sustainability. Join us as we celebrate the world of cars and the impact they have on our lives.</p>
+        </div>
+    </div>
+
+  <span class="fonts"><h1>Trailers</h1></span>
+    <div class="video-section">
+      <div class="video-container" class="trailer">
+        <video controls>
+          <source src="Video (Individual Cars)/lv_0_20241024145926.mp4" type="video/mp4">
+      </video>
+      </div>
+  
+      <div class="video-container" class="trailer">
+        <video controls>
+          <source src="Video (Individual Cars)/lv_0_20241024151627.mp4" type="video/mp4">
+      </video>
+      </div>
+  
+      <div class="video-container" class="trailer">
+        <video controls>
+          <source src="Video (Individual Cars)/lv_0_20241024151751.mp4" type="video/mp4">
+      </video>
+      </div>
+    </div>
+
+    <h2 class="featured">Featured Models</h2>
+    <div class="content-wrapper">
+    <div class="card-container">
+      <div class="card">
+        <a href="test61.html"><img src="images/19208-removebg-preview.png" alt="Car"></a>
+        <h3>Mercedes-AMG G 63</h3>
+    </div>
+    <div class="card">
+        <a href="test62.html"><img src="images/19157-removebg-preview.png" alt="Car"></a>
+        <h3>Bentley Continental GTC</h3>
+    </div>
+    <div class="card">
+        <a href="test63.html"><img src="images/19142-removebg-preview.png" alt="Car"></a>
+        <h3>Ram Power Wagon Crew Cab</h3>
+    </div>
+    <div class="card">
+        <a href="test64.html"><img src="images/19201-removebg-preview.png" alt="Car"></a>
+        <h3>Rolls-Royce Cullinan</h3>
+    </div>
+    <div class="card">
+        <a href="test65.html"><img src="images/19019-removebg-preview.png" alt="Car"></a>
+        <h3>Mansory Range Rover SV</h3>
+    </div>
+    <div class="card">
+        <a href="test66.html"><img src="images/18439-removebg-preview.png" alt="Car"></a>
+        <h3>McLaren 720S</h3>
+    </div>
+    <div class="card">
+        <a href="test67.html"><img src="images/18451-removebg-preview.png" alt="Car"></a>
+        <h3>Toyota GR Supra Gt4</h3>
+    </div>
+    <div class="card">
+        <a href="test68.html"><img src="images/17374-removebg-preview.png" alt="Car"></a>
+        <h3>Ford Bronco Raptor</h3>
+    </div>
+    <div class="card">
+        <a href="test69.html"><img src="images/8573-removebg-preview.png" alt="Car"></a>
+        <h3>Dodge Charger Daytona SRT</h3>
+    </div>
+    <div class="card">
+        <a href="test70.html"><img src="images/14485-removebg-preview.png" alt="Car"></a>
+        <h3>Bugatti Chiron Super Sport</h3>
+    </div>
+    <div class="card">
+        <a href="test71.html"><img src="images/11816-removebg-preview.png" alt="Car"></a>
+        <h3>Cadillac Escalade</h3>
+    </div>
+    <div class="card">
+        <a href="test72.html"><img src="images/11415-removebg-preview.png" alt="Car"></a>
+        <h3>Ford Mustang EcoBoost</h3>
+    </div>
+         </div>
+      </div>
+      
+      <a href="lambo.html">
+        <button class="seemore">
+            <span>See More</span>
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 74 74"
+                height="34"
+                width="34"
+            >
+                <circle stroke-width="3" stroke="black" r="35.5" cy="37" cx="37"></circle>
+                <path
+                    fill="black"
+                    d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"
+                ></path>
+            </svg>
+        </button>
+    </a>
+
+      <section class="comparision">
+        <h2 class="comparison-chart-title">Car Model Comparison Chart</h2>
+        <br>
+        <table>
+            <thead>
+                <tr>
+                    <th>Car Model</th>
+                    <th>Horsepower</th>
+                    <th>Fuel Efficiency (MPG)</th>
+                    <th>Top Speed (MPH)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mercedes-AMG G 63</td>
+                    <td>577 hp</td>
+                    <td>13 city / 16 highway</td>
+                    <td>137 mph</td>
+                </tr>
+                <tr>
+                    <td>Bentley Continental GTC</td>
+                    <td>542 hp</td>
+                    <td>18 city / 26 highway</td>
+                    <td>207 mph</td>
+                </tr>
+                <tr>
+                    <td>Ram Power Wagon Crew Cab</td>
+                    <td>410 hp</td>
+                    <td>14 city / 19 highway</td>
+                    <td>95 mph</td>
+                </tr>
+                <tr>
+                    <td>Rolls-Royce Cullinan</td>
+                    <td>563 hp</td>
+                    <td>12 city / 18 highway</td>
+                    <td>155 mph</td>
+                </tr>
+                <tr>
+                    <td>Mansory Range Rover SV</td>
+                    <td>650 hp</td>
+                    <td>15 city / 22 highway</td>
+                    <td>177 mph</td>
+                </tr>
+                <tr>
+                    <td>McLaren 720S</td>
+                    <td>710 hp</td>
+                    <td>15 city / 22 highway</td>
+                    <td>212 mph</td>
+                </tr>
+                <tr>
+                    <td>Toyota GR Supra GT4</td>
+                    <td>429 hp</td>
+                    <td>24 city / 31 highway</td>
+                    <td>165 mph</td>
+                </tr>
+                <tr>
+                    <td>Ford Bronco Raptor</td>
+                    <td>418 hp</td>
+                    <td>15 city / 16 highway</td>
+                    <td>130 mph</td>
+                </tr>
+                <tr>
+                    <td>Dodge Charger Daytona SRT</td>
+                    <td>717 hp</td>
+                    <td>12 city / 21 highway</td>
+                    <td>203 mph</td>
+                </tr>
+                <tr>
+                    <td>Bugatti Chiron Super Sport</td>
+                    <td>1,600 hp</td>
+                    <td>9 city / 14 highway</td>
+                    <td>304 mph</td>
+                </tr>
+                <tr>
+                    <td>Cadillac Escalade</td>
+                    <td>420 hp</td>
+                    <td>15 city / 20 highway</td>
+                    <td>112 mph</td>
+                </tr>
+                <tr>
+                    <td>Ford Mustang EcoBoost</td>
+                    <td>310 hp</td>
+                    <td>21 city / 32 highway</td>
+                    <td>155 mph</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+      
+
+    <div class="container2">
+        <div class="left-section">
+
+            <div class="revuelto-logo"><h1>Importance of Car Models</h1></div>
+            <p>Car models are important because they provide consumers with a diverse range of choices tailored to various needs and preferences,
+            allowing individuals to find vehicles that suit their lifestyles. They also serve as platforms for innovation, showcasing the latest
+            advancements in technology, safety, and performance, which drives competition among manufacturers. Many models become cultural icons,
+            representing status and influencing trends that extend beyond the automotive world. Additionally, the automotive industry significantly
+            impacts the economy, creating jobs and stimulating related sectors. As environmental concerns rise, car models that focus on sustainability and fuel efficiency
+            play a crucial role in promoting greener transportation solutions.</p>
+        </div>
+        <div class="right-section">
+            <img src="Images/pic6.png" alt="Revuelto Top Image" class="top-image">
+            <img src="Images/lambo3.png" alt="Revuelto Bottom Image" class="bottom-image">
+        </div>
+    </div>
+
+    <br><br><br><br><br>
+    
+    <section class="partnership">
+      <h3>Our Best and Popular</h3>
+      <h1>Car Brands</h1>
+     <div class="car-logos">
+         <a href="https://www.bmw.com.ph/"><img src="car logos/bmw.png" alt=""></a>
+         <a href="https://www.ford.com.ph/"><img src="car logos/ford.png" alt=""></a>
+         <a href="https://www.mercedes-benz.ph/"><img src="car logos/mercedes.png" alt=""></a>
+         <a href="https://www.rolls-roycemotorcars.com/"><img src="car logos/rolls-royce.png" alt=""></a>
+         <a href="https://www.ferrari.com/"><img src="car logos/ferrari.png" alt=""></a>
+         <a href="https://toyota.com.ph/"><img src="car logos/toyota.png" alt=""></a>
+         <a href="https://www.landrover.ph/"><img src="car logos/landrover.png" alt=""></a>
+     </div>
+ </section>
+
+    <footer class="footer"> 
+        <div class="section__container subscribe__container">
+          <div class="subscribe__content">
+            <p class="section__subheader" style="color:#132d8b">Shift Gear</p>
+            <h2 class="section__header">Subscribe To Our</h2>
+            <h2 class="section__header">ShiftGear</h2>
+
+            <p class="section__description">
+              Subscribe to our newsletter and receive exclusive content, expert
+              insights, and special offers delivered directly to your inbox.
+            </p>
+            
+          </div>
+
+          <div class="subscribe__form">
+            <form action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="ab8ee39c-a224-455e-ae1f-a1cc6d4b15fc">
+              <input type="text" placeholder="Your Email" />
+              <input class="Subscribe-btn" type="submit" value="Subscribe">
+            </form>
+          </div>
+        </div>
+        
+        <div class="section__container footer__container">
+          <div class="footer__col">
+            <div class="logo footer__logo">
+              <a href="home.html"><img src="Images/logo.png" alt="logo" /></a>
+            </div>
+            <p class="section__description">
+              With a rich legacy spanning 1 years, on Web development we made a website for semi finals defense.
+            </p>
+            <ul class="footer__socials">
+              <li>
+                <a href="https://www.facebook.com/profile.php?id=61567729138408"><i class="ri-facebook-fill"></i></a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/shiftgearluxury_cars/"><i class="ri-instagram-line"></i></a>
+              </li>
+              <li>
+                <a href="https://x.com/ShiftGear111120"><i class="ri-twitter-line"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Executive Team</h4>
+            <ul class="footer__links">
+              <li><a href="https://www.facebook.com/kitanthony.lebosada">KIT ANTHONY</a></li>
+              <li><a href="https://www.facebook.com/bogok13">JOSHUA</a></li>
+              <li><a href="https://www.facebook.com/cjamaquin14">CHRISTIAN JOHN</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=61559882728031">JOHN ARIEL</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=100087575589146&mibextid=LQQJ4d">LURAMAE</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=100017789855024">DANNIELLE FRANCIS</a></li>
+
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Contact Info</h4>
+            <ul class="footer__links">
+              <li>
+                <p>
+                  Experience the magic of a GEARSHIFT ride as we pamper your car
+                  with precision care
+                </p>
+              </li>
+              <li>
+                <p>Phone: <span>+63 31 7852 397</span></p>
+              </li>
+              <li>
+                <p>Email: <span>shiftgearluxurycars@gmail.com</span></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+      <div class="footer__bar">
+        &copy;ShiftGear 2024. All rights reserved.
+      </div>
+
+      <script>
+        window.addEventListener('scroll', function() {
+        const header = document.querySelector('.header');
+        const scrollPosition = window.scrollY;
+
+        if (scrollPosition > 0) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+      </script>
+    <script type="text/javascript" src="Model.js"></script>
+    
+</body>
+</html>

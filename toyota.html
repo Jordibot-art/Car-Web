@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models</title>
+    <link rel="stylesheet" href="toyota.css">
+    <link rel="icon" href="Images/icon.png">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="sidebar-header">
+        <a class="logo-wrapper">
+          <img src="Images/logo.png" alt="Logo">
+          <h2 class="hidden">SHIFT GEAR</h2>
+        </a>
+        <button class="toggle-btn">
+          <img src="Images/Greater-than.png" alt="expand button" class="togs">
+        </button>
+      </div>
+
+
+      <div class="sidebar-links">
+        <a class="link" href="lambo.html">
+          <img src="Images/lambo-logo.png" alt="">
+          <span class="hidden">Lamborghini</span>
+        </a>
+
+        <a class="link" href="tesla.html">
+          <img src="Images/tesla-logo.png" alt="">
+          <span class="hidden">Tesla</span>
+        </a>
+
+        <a class="link" href="ferrari.html">
+          <img src="Images/Ferrari-logo.png" alt="">
+          <span class="hidden">Ferrari</span>
+        </a>
+        </li>
+        <a class="link" href="ford.html">
+          <img src="Images/fordlogo.png" alt="">
+          <span class="hidden">Ford</span>
+        </a>
+      
+        <a class="link active" href="toyota.html">
+          <img src="Images/toyota.png" alt="">
+          <span class="hidden">Toyota</span>
+        </a>
+
+        <a class="link" href="mclaren.html">
+          <img src="Images/mclaren-logo.png" alt="">
+          <span class="hidden">McLaren</span>
+        </a>
+
+        <a class="link" href="home.html">
+          <img src="Images/home-icon.png" alt="">
+          <span class="hidden">Home</span>
+        </a>
+
+        <a class="link" href="model.html">
+          <img src="Images/model-icon.png" alt="">
+          <span class="hidden">Models</span>
+        </a>
+
+        <a class="link" href="contact.html">
+          <img src="Images/phone-icon.png" alt="">
+          <span class="hidden">Inquiry</span>
+        </a>
+         
+      </div>
+
+
+        
+    </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+              <h2 style="font-size: 55px;">Toyota</h2>
+              <h1>Models</h1>
+              <a href="#learn-more" class="hero-btn">Learn More</a>
+            </div>
+          </section>
+        
+          <div class="temerario">
+     <img src="Images/toyota2.png" alt="" class="photo1" id="learn-more">
+            <p class="text"> <img src="Images/Toyota GR86.png" alt="" class="logo">
+                <br><br><br>
+                The Toyota GR86 is a thrilling sports coupe designed for driving enthusiasts who crave pure performance and precision handling. Born from Toyota’s motorsport heritage and collaboration with Gazoo Racing, the GR86 boasts a lightweight, aerodynamic design and a low center of gravity, ensuring exceptional agility and responsiveness on the road. Powered by a 2.4-liter naturally aspirated boxer engine, it delivers an engaging and exhilarating driving experience with sharp acceleration and smooth power delivery.</p>
+          </div>
+          <a href="test38.html" class="button-temerario">Toyota GR86</a>
+
+
+          <div class="revuelto">
+            
+    <img src="Images/toyota3.png" alt="" class="photo2">
+      <p class="text2"> <img src="Images/Toyota Land Cruiser.png" alt="" class="logo2">
+                <br><br>
+                The Toyota Land Cruiser is an iconic SUV known for its legendary durability, off-road prowess, and<br>
+                luxury. Built to conquer the toughest terrains while offering supreme comfort, the Land Cruiser is<br>
+                powered by a robust engine that provides excellent towing capacity and all-terrain capability. Its <br>
+                body-on-frame construction and advanced 4WD system ensure that it can handle rugged landscapes<br>
+                with ease, making it a favorite for adventurers and overlanders worldwide.<br>
+     <a href="test39.html" class="button-Revuelto">Toyota Land Cruiser</a>
+
+                </p>
+
+</div>
+
+    <br>
+     <img src="Images/toyota4.png" alt="" class="photo3">
+     <br>
+
+     <div class="urus">     
+      <img src="Images/toyota5.png" alt="" class="photo4">
+      <p class="text3"> <img src="Images/Toyota Mirai.png" alt="" class="logo3">
+        <br><br>
+       
+The Toyota Mirai represents the future of sustainable driving, as one of the world's first hydrogen fuel cell electric vehicles (FCEV). Combining cutting-edge technology with a sleek, futuristic design, the Mirai offers zero-emission driving without compromising on performance or luxury. Powered by a hydrogen fuel cell system, the Mirai converts hydrogen into electricity, delivering smooth, quiet, and efficient performance with a long driving range and quick refueling times.
+          <br><br>
+          <a href="test40.html" class="button-Urus">Toyota Mirai</a>
+        <a href="test41.html" class="button-Urus">Toyota C-HR</a> 
+</p>
+       </div>
+   
+      <img src="Images/toyota6.png" alt="" class="photo5">
+      
+    <script>
+      
+
+const toggleSidebar = () => {
+  if (!isTransitioning) {
+    isTransitioning = true;
+    document.body.classList.toggle("active");
+
+    const isActive = document.body.classList.contains("active");
+    localStorage.setItem('sidebarState', isActive ? 'active' : 'inactive');
+
+    setTimeout(() => {
+      isTransitioning = false;
+    }, 300);
+  }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedState = localStorage.getItem('sidebarState');
+  if (savedState === 'active') {
+    document.body.classList.add('active');
+  }
+});
+    
+      
+const sidebarBtn = document.querySelector(".toggle-btn");
+const sidebar = document.querySelector("aside");
+
+sidebarBtn.addEventListener("click", () => {
+  document.body.classList.toggle("active");
+});
+
+document.body.classList.add("active");
+
+
+    </script>
+  </body>
+</html>
