@@ -66,6 +66,16 @@ header img{
 .navbar a:hover{
   color: #1743e3;
 }
+.menu-btn {
+    display: none;
+    font-size: 35px;
+    color: #222;
+    cursor: pointer;
+    z-index: 1001;
+}
+.header.scrolled .menu-btn {
+    color: #eaeaea;
+}
 
 @keyframes scrollX {
   0%, 10%{
@@ -998,6 +1008,114 @@ th, td {
 th {
   background-color: #f2f2f2;
 }
+
+/* Additional Responsive Tweaks */
+@media screen and (max-width: 1024px) {
+    .container1, .container2 {
+        flex-direction: column;
+        height: auto;
+    }
+    .left-section, .right-section {
+        width: 100% !important;
+        padding: 20px;
+    }
+    .left-section {
+        clip-path: none !important;
+    }
+    .top-image, .bottom-image {
+        clip-path: none !important;
+    }
+    .video-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    video {
+        width: 90%;
+        max-width: 500px;
+    }
+    .card-container {
+        margin-left: 0;
+    }
+    .featured {
+        margin-left: 0;
+        text-align: center;
+    }
+    .seemore {
+        margin-left: 50%;
+        transform: translateX(-50%);
+    }
+    .comparision {
+        overflow-x: auto;
+        padding: 0 10px;
+    }
+    table {
+        min-width: 600px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+    .navbar {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 250px;
+        height: 100vh;
+        background: rgb(19, 19, 19);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+    .navbar.active {
+        right: 0;
+    }
+    .navbar a {
+        margin: 20px 0;
+        font-size: 18px;
+        color: #eaeaea;
+    }
+    .carousel {
+        height: 70vh;
+    }
+    .carousel .list .item {
+        width: 120px;
+        height: 180px;
+        left: 60%;
+    }
+    .list .item .content {
+        left: 20px;
+        width: 80%;
+    }
+    .content .title, .content .name {
+        font-size: 30px;
+    }
+    .arrows {
+        right: 10%;
+        top: 90%;
+    }
+    .searchbar {
+        float: none;
+        margin: 20px auto;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .footer__container {
+        grid-template-columns: 1fr;
+    }
+    .footer__logo img {
+        max-width: 100%;
+    }
+}
+
 
 tbody tr:hover {
   background-color: #f1f1f1;
